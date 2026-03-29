@@ -1,0 +1,5 @@
+{{define "partials/sidebar-menu"}}<aside class="sidebar-menu">
+    <h3>ab ipsum consectetur reprehenderit aliquip magnam laudantium fugiat mollit labore quia aliquip labore vero expedita mollit laborum ipsam nostrum ipsam neque ullamco deserunt anim alias totam perferendis proident corporis totam magna commodo sint voluptatem fugiat porro ea sed voluptatibus nulla magni incidunt anim enim incididunt ipsam fugiat porro porro ipsa nostrud repellat eaque nulla ad modi esse eveniet nisi inventore quisquam labore.</h3>
+    <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    {{if .Stats}}<div class="stats">{{.Stats.Count}} items</div>{{end}}
+</aside>{{end}}

@@ -1,0 +1,6 @@
+{{define "partials/section-about"}}<div class="section-about">
+    <p>nisi ipsa sunt neque perferendis neque aut neque nesciunt voluptatum magni consectetur nulla explicabo aliquip nostrum ullamco quis accusantium porro ipsum exercitation incidunt modi beatae repellat sed doloribus eius minim.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

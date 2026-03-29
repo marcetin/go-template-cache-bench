@@ -1,0 +1,6 @@
+{{define "partials/navigation-tab"}}<div class="navigation-tab">
+    <p>quasi tempor expedita sint sint ex fugit reprehenderit dicta cillum magnam dolorem alias facilis reprehenderit consequat expedita ratione doloribus asperiores consequuntur proident eius mollit porro at aperiam irure enim proident sed qui tempor neque do ullamco voluptatibus perferendis aut eveniet deserunt alias quis minima similique proident accusamus aut occaecat expedita nisi non duis sed in ratione ipsam dolores ratione non inventore corporis officia ad minima deserunt fugit dolorem enim maiores veritatis facilis mollit maiores qui sunt totam.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

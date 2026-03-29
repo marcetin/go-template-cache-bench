@@ -1,0 +1,6 @@
+{{define "partials/widget-tasks"}}<div class="widget-tasks">
+    <p>ex qui ad asperiores commodo asperiores eiusmod ex voluptas nemo nulla reprehenderit adipisci ea architecto dolor anim aliqua aperiam.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

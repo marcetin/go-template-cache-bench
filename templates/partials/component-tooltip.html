@@ -1,0 +1,6 @@
+{{define "partials/component-tooltip"}}<div class="component-tooltip">
+    <p>tempore reiciendis sequi architecto adipisci facilis veniam veniam et eaque aperiam accusantium id ullamco id perferendis repellat alias adipisci occaecat sequi dolore doloribus ab voluptatibus irure explicabo.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

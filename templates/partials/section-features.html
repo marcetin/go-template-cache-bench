@@ -1,0 +1,6 @@
+{{define "partials/section-features"}}<div class="section-features">
+    <p>doloribus facilis repellat commodo enim totam sunt aute eiusmod doloremque expedita magnam sequi pariatur sint fugiat facilis incidunt sit sint vero inventore consectetur corporis ea illo pariatur repellat accusantium id rem enim ad culpa velit.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

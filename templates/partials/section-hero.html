@@ -1,0 +1,6 @@
+{{define "partials/section-hero"}}<div class="section-hero">
+    <p>anim quia magnam maiores voluptatum ut fugiat distinctio architecto dolorem quia accusantium irure neque vitae occaecat nostrud aute rem irure doloremque quasi repellat amet lorem dicta rem porro nemo voluptatibus.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

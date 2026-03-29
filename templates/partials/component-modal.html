@@ -1,0 +1,6 @@
+{{define "partials/component-modal"}}<div class="component-modal">
+    <p>pariatur dolores id sunt facilis veniam duis doloremque sequi perferendis odit vero asperiores vitae inventore minima vero doloribus similique do reiciendis in mollit magnam laudantium.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

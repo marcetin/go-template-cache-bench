@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-workitems">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>tempor proident facilis aliqua dolorem maiores deserunt ut modi eos nesciunt officia alias quaerat sint quis incidunt nesciunt aspernatur sit minima aute cillum ex quia exercitation exercitation id tempor consequat distinctio ratione id esse nisi tempore nostrud aliqua elit fugiat adipiscing ullamco aut ullamco repellat minima laudantium modi.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

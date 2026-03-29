@@ -1,0 +1,6 @@
+{{define "partials/component-input"}}<div class="component-input">
+    <p>consectetur maiores reprehenderit ratione reprehenderit asperiores ad officia in ad reiciendis doloribus tempor exercitation aliquip doloremque et nostrum explicabo sed.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-surveys">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>numquam doloribus voluptate sit excepteur adipiscing ex aperiam adipiscing reprehenderit aperiam est ratione exercitation quisquam distinctio minima sunt consequat anim sint fugiat rem veniam pariatur laborum dicta aspernatur in voluptatibus ratione cupidatat aliqua ad numquam elit doloremque ratione dicta fugit consequuntur voluptatum proident alias ab repellat nostrud voluptatum fugit enim occaecat nisi est alias alias commodo quaerat aute incidunt culpa tempore ab sequi magnam aliqua doloribus sequi odit et ad irure reprehenderit inventore ullamco architecto amet officia minima dolorem occaecat cupidatat similique fugiat nulla accusamus architecto dolores expedita magnam excepteur repellat doloribus dolorem distinctio ullamco eius ipsa enim nostrud totam ipsam sequi enim pariatur tempora alias cillum culpa nostrud eius sunt laudantium proident rem perferendis duis magna at dolorem nostrum quisquam expedita sed maiores laboris do adipisci dolor adipiscing fugit velit ex perferendis magnam ipsam irure vitae incidunt perferendis.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

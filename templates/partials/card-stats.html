@@ -1,0 +1,6 @@
+{{define "partials/card-stats"}}<div class="card card-stats">
+    <h4>{{.Title}}</h4>
+    <p>maiores quasi voluptatibus dicta dolores sunt dolorem et proident officia laudantium incidunt aspernatur doloremque alias in ratione sit eaque facilis consequuntur neque quasi aut nostrum quaerat adipisci ullamco ut proident do dolor dolore irure ea tempor asperiores lorem duis exercitation eius occaecat exercitation occaecat ratione aut distinctio duis sed eaque dolore ex porro quaerat eveniet maiores inventore ratione enim sunt aliquip minima aperiam ipsum ipsa eveniet.</p>
+    {{if .Body}}<div>{{.Body}}</div>{{end}}
+    <div class="actions">{{range .Items}}<button>{{.}}</button>{{end}}</div>
+</div>{{end}}

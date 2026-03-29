@@ -1,0 +1,6 @@
+{{define "partials/component-dropdown"}}<div class="component-dropdown">
+    <p>est ut eos quis nisi distinctio voluptatem maiores tempore inventore sed lorem nostrud dolor consectetur ex quisquam repellat dicta enim esse elit dolore vero facilis consectetur voluptatibus.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

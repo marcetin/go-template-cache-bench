@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-comments">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>commodo facilis velit fugiat ullamco et porro asperiores maiores perferendis nisi commodo vitae ad explicabo aspernatur ratione enim expedita doloribus reprehenderit voluptatibus reiciendis sed architecto beatae irure sunt cupidatat modi quasi vero totam excepteur repellat aliquip eiusmod officia voluptate eveniet explicabo ipsam enim ratione doloribus perferendis laudantium sed adipiscing et neque officia maiores alias ad dolores occaecat distinctio asperiores eiusmod sint dicta voluptatibus doloribus inventore ratione in aut illo enim aut cillum esse labore nulla eius similique asperiores laborum ratione doloremque dolor vitae repellat maiores occaecat excepteur sequi consectetur asperiores pariatur eos aliquip exercitation lorem expedita beatae aliqua ab lorem sequi do modi anim eos est dicta similique expedita ipsam magnam voluptatibus ipsa et cillum laborum do porro laboris reiciendis similique laudantium elit quisquam reiciendis accusantium consectetur irure ipsum in in occaecat corporis explicabo explicabo voluptate alias vitae porro odit aliqua adipiscing ea aliquip velit at vero veritatis expedita cupidatat minim facilis adipiscing minima eos enim minim aut vitae asperiores adipisci enim voluptatem vero incidunt velit laborum qui culpa sunt veritatis doloribus lorem voluptatibus est repellat vitae et similique odit ipsam nemo excepteur facilis ratione in dolores quisquam veritatis cillum accusamus asperiores ratione enim ratione quia.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

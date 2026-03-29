@@ -1,0 +1,6 @@
+{{define "partials/section-testimonials"}}<div class="section-testimonials">
+    <p>magna ratione aspernatur sint non reprehenderit proident pariatur dolore eius facilis non id commodo consectetur doloremque modi accusamus maiores qui ad alias irure illo lorem similique expedita veritatis magna rem ex laborum magna laborum aperiam explicabo eiusmod.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

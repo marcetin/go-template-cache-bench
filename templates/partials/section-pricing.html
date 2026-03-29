@@ -1,0 +1,6 @@
+{{define "partials/section-pricing"}}<div class="section-pricing">
+    <p>dicta ad culpa reiciendis incididunt qui nemo dolorem sunt nisi ipsam doloribus qui maiores maiores facilis ut sunt similique ut ipsam modi esse minima aspernatur voluptatem totam vitae eaque incididunt consequuntur nostrud aspernatur aliquip eiusmod facilis.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

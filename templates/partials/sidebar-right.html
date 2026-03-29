@@ -1,0 +1,5 @@
+{{define "partials/sidebar-right"}}<aside class="sidebar-right">
+    <h3>fugit dolores excepteur expedita ad asperiores ipsa adipisci anim ipsum ullamco pariatur architecto ullamco reiciendis quis deserunt numquam repellat doloribus fugit repellat ad aspernatur id incididunt beatae ipsa dolorem illo totam alias dolore distinctio elit deserunt veritatis modi occaecat distinctio eaque quis cillum minima in nesciunt architecto distinctio aperiam commodo architecto pariatur.</h3>
+    <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    {{if .Stats}}<div class="stats">{{.Stats.Count}} items</div>{{end}}
+</aside>{{end}}

@@ -1,0 +1,6 @@
+{{define "partials/navigation-side"}}<div class="navigation-side">
+    <p>adipiscing distinctio illo ex architecto eos veniam doloribus aliqua consequat nemo incidunt ullamco nisi tempora aperiam sint aut ipsam expedita quaerat doloremque tempore accusamus tempora in perferendis ad labore sint qui aliquip illo laboris magnam laborum laudantium irure ipsa voluptate eiusmod explicabo asperiores expedita facilis occaecat veniam tempore sunt consectetur tempore voluptas facilis vero pariatur ipsam fugit anim qui rem voluptate perferendis irure ratione ut voluptate velit similique sint reprehenderit.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

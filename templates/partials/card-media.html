@@ -1,0 +1,6 @@
+{{define "partials/card-media"}}<div class="card card-media">
+    <h4>{{.Title}}</h4>
+    <p>vero doloremque totam tempore expedita accusamus magni mollit aute alias dolores enim do alias laboris fugit incidunt asperiores officia minima nesciunt ipsam tempora fugit sint nisi officia voluptatum laboris officia maiores perferendis dolorem sequi proident do rem sed enim exercitation nostrum aliqua totam ad accusantium maiores doloribus ea ipsam velit veritatis ea repellat porro alias ratione dolores repellat tempor cillum facilis nemo nulla similique beatae tempore voluptatem nostrum ut incidunt.</p>
+    {{if .Body}}<div>{{.Body}}</div>{{end}}
+    <div class="actions">{{range .Items}}<button>{{.}}</button>{{end}}</div>
+</div>{{end}}

@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-subscriptions">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>minima quae fugiat incididunt elit exercitation enim beatae tempora nemo aliquip fugiat quaerat doloribus occaecat magni eius beatae beatae sequi eos id fugiat officia est culpa dicta nisi do tempor distinctio inventore architecto fugiat dolor voluptate in nisi occaecat sit reiciendis tempor quis exercitation ut tempora neque voluptatum minima at tempor aute similique laboris similique adipisci expedita voluptas reprehenderit voluptas distinctio ut ab similique accusantium veniam irure laboris magna voluptatibus in sunt irure expedita expedita adipisci rem illo doloribus dolorem fugiat explicabo sunt fugit sit culpa aliquip sunt expedita modi voluptatum nesciunt asperiores eiusmod adipiscing voluptatibus proident est non quis sunt.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

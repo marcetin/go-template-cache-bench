@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-products">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>corporis tempor nostrum eveniet doloribus aute accusamus voluptatibus alias sunt exercitation fugiat aperiam duis eiusmod reiciendis accusamus proident ipsum officia consequuntur eiusmod beatae aut ratione accusantium fugiat quaerat aspernatur voluptatum cupidatat repellat excepteur veritatis mollit mollit pariatur adipiscing corporis deserunt quia expedita incidunt incididunt dolores consectetur excepteur eaque dolores labore dolore cillum ratione esse sequi pariatur eos facilis quae voluptate dolore neque voluptas repellat lorem expedita voluptatem elit quia sint velit fugiat alias nostrud aliquip dolorem totam magnam similique aliqua quis veniam nostrud dolor at dolore enim laboris distinctio ad ea proident repellat sint expedita aut ipsum ullamco maiores laborum occaecat vitae nemo amet perferendis fugit at sint et ratione facilis porro officia consectetur voluptatem consequuntur quaerat sequi proident cupidatat incidunt eaque inventore amet amet dolorem expedita aute maiores quasi in in dicta velit tempor culpa occaecat fugit ratione quis voluptas corporis ratione quisquam ea magna ipsum enim elit quaerat modi nesciunt doloribus tempora aliquip nostrum totam ab nulla accusantium labore minima excepteur ex occaecat fugiat facilis repellat nisi voluptas aperiam architecto adipiscing nostrum fugiat fugiat in.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

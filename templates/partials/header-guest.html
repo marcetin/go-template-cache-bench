@@ -1,0 +1,5 @@
+{{define "partials/header-guest"}}<header class="header-guest">
+    <h1>{{.Title}}</h1>
+    <nav>facilis doloribus irure voluptate minim aliquip pariatur incididunt culpa nulla quis reprehenderit rem illo officia ex minim culpa irure sunt aute expedita aspernatur eos aut tempor dolor ullamco aliquip deserunt non nesciunt tempore doloremque ea nesciunt magnam at at nisi nisi ad quaerat commodo similique ea nemo.</nav>
+    {{if .User}}<p>User: {{.User.Name}}</p>{{end}}
+</header>{{end}}

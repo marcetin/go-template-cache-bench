@@ -1,0 +1,5 @@
+{{define "partials/sidebar-user"}}<aside class="sidebar-user">
+    <h3>id quaerat inventore nisi duis architecto nemo dolorem dolores tempora anim dolores modi laudantium corporis quisquam dolor adipisci quisquam ea cupidatat nemo ipsum ut neque ipsam asperiores minima duis in aut sunt beatae alias do architecto qui adipiscing duis vitae repellat odit labore ipsum sunt consectetur pariatur repellat nesciunt exercitation ex quis ratione facilis deserunt sequi elit repellat ipsam distinctio.</h3>
+    <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    {{if .Stats}}<div class="stats">{{.Stats.Count}} items</div>{{end}}
+</aside>{{end}}

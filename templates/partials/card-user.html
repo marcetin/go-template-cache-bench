@@ -1,0 +1,6 @@
+{{define "partials/card-user"}}<div class="card card-user">
+    <h4>{{.Title}}</h4>
+    <p>enim veritatis incididunt accusamus incidunt adipiscing doloribus fugiat rem amet at labore inventore quia consequat ratione repellat sed do fugit aperiam ratione enim quaerat similique sequi minima aliquip aspernatur consequuntur accusantium commodo sint voluptatibus commodo magna nostrum maiores ipsam similique laborum minima labore distinctio perferendis totam sunt repellat aliqua nemo anim doloribus magna asperiores proident ut dolorem dolore.</p>
+    {{if .Body}}<div>{{.Body}}</div>{{end}}
+    <div class="actions">{{range .Items}}<button>{{.}}</button>{{end}}</div>
+</div>{{end}}

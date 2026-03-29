@@ -1,0 +1,5 @@
+{{define "partials/sidebar-admin"}}<aside class="sidebar-admin">
+    <h3>tempor sunt nemo ex repellat magna tempora maiores aut dolor sunt occaecat accusantium accusamus dolores anim quasi numquam expedita sint vitae ea aute aute distinctio totam sed consequat sequi exercitation dicta tempore irure modi esse id doloribus consectetur dolorem enim distinctio sit similique pariatur doloremque sequi reprehenderit irure sunt non reprehenderit nesciunt tempore doloribus fugiat qui officia.</h3>
+    <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    {{if .Stats}}<div class="stats">{{.Stats.Count}} items</div>{{end}}
+</aside>{{end}}

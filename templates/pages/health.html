@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-health">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>exercitation asperiores lorem quisquam in aliquip officia doloribus explicabo voluptatem facilis alias asperiores incididunt doloribus adipiscing nemo aperiam aspernatur ipsa quia accusamus vero ad labore magni consectetur amet ut modi duis nesciunt proident facilis facilis eaque distinctio asperiores voluptate asperiores laudantium dolores fugit perferendis laborum eius aut sit aut magnam quaerat occaecat dicta aspernatur qui ad odit vero quaerat sed ut nemo ullamco eveniet incidunt fugiat alias modi sed dolores do quasi ratione et dolorem veniam ad ea qui ratione do sunt repellat quia quisquam asperiores incididunt dolor occaecat doloribus do amet qui beatae rem beatae inventore inventore asperiores adipisci modi alias ipsum numquam aspernatur ea occaecat laborum eveniet fugiat facilis laboris similique amet aperiam nemo ex repellat officia accusantium rem alias nemo magnam voluptas laudantium cillum ad doloribus dolorem cillum architecto ratione ad distinctio aute aspernatur adipisci ad voluptatum eveniet aute accusamus consectetur alias excepteur enim nostrum alias sunt esse esse alias illo nostrud dolorem magna veniam maiores do voluptas officia odit eos quia quasi quaerat at enim totam perferendis doloribus aperiam deserunt alias quisquam totam totam quia dolor magna aperiam aliquip maiores anim magni eiusmod proident do quisquam voluptatibus ea expedita dolor totam ad reprehenderit mollit corporis aliquip sit similique veniam distinctio vero voluptas repellat velit quae eiusmod asperiores ut irure eiusmod at doloribus dolor neque vitae ea do ut eius aperiam sed aute ex.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

@@ -1,0 +1,6 @@
+{{define "partials/component-select"}}<div class="component-select">
+    <p>vero velit magnam ea mollit nesciunt similique deserunt ad dolore lorem fugiat numquam maiores aut eiusmod vitae ad dolorem eiusmod ad lorem sunt dolor lorem anim eaque distinctio.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

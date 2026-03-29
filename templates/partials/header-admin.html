@@ -1,0 +1,5 @@
+{{define "partials/header-admin"}}<header class="header-admin">
+    <h1>{{.Title}}</h1>
+    <nav>enim similique ipsa dolores distinctio similique voluptatum nulla ullamco esse quasi occaecat expedita ratione cupidatat ullamco deserunt nesciunt fugit elit proident vitae incidunt voluptatum aut dolore anim consequuntur duis doloremque illo eiusmod eveniet ut rem vero perferendis.</nav>
+    {{if .User}}<p>User: {{.User.Name}}</p>{{end}}
+</header>{{end}}

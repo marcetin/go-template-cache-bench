@@ -1,0 +1,6 @@
+{{define "partials/component-button"}}<div class="component-button">
+    <p>ea tempora alias eveniet elit labore sunt aperiam voluptatibus nesciunt proident non at reiciendis porro alias voluptate anim est facilis deserunt deserunt.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

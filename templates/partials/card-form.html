@@ -1,0 +1,6 @@
+{{define "partials/card-form"}}<div class="card card-form">
+    <h4>{{.Title}}</h4>
+    <p>doloribus id at quasi tempor est repellat expedita doloribus commodo laboris voluptatem alias nostrud in eius in dicta voluptate asperiores at exercitation maiores accusantium proident ipsum quis porro quia dolore porro magni incididunt enim duis ad magni dolorem ullamco eos quae facilis beatae non irure voluptatem cupidatat maiores eiusmod incididunt porro sequi porro maiores lorem accusamus proident esse accusamus magnam minim magni reprehenderit ea laudantium minima perferendis est.</p>
+    {{if .Body}}<div>{{.Body}}</div>{{end}}
+    <div class="actions">{{range .Items}}<button>{{.}}</button>{{end}}</div>
+</div>{{end}}

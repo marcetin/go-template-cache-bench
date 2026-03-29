@@ -1,0 +1,6 @@
+{{define "partials/navigation-breadcrumb"}}<div class="navigation-breadcrumb">
+    <p>eius tempor culpa expedita lorem quis vero alias ad expedita quae incididunt eaque dicta adipiscing asperiores aspernatur aspernatur ad dicta repellat accusantium proident culpa dicta sunt enim magnam ipsam odit cupidatat pariatur nesciunt quasi sunt exercitation sunt maiores voluptas neque quaerat magni ea fugiat consequuntur aspernatur adipisci numquam ab quis aliquip doloribus id quis irure illo tempore sint aute laboris culpa proident sit accusantium doloribus enim sint incididunt enim perferendis elit ratione aspernatur quis eveniet sunt.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

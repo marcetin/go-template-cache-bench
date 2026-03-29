@@ -1,0 +1,6 @@
+{{define "partials/widget-alerts"}}<div class="widget-alerts">
+    <p>reiciendis consequuntur adipiscing irure modi at nostrum amet sit quisquam est similique id similique alias aut ipsa sunt nulla.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

@@ -1,0 +1,6 @@
+{{define "partials/widget-news"}}<div class="widget-news">
+    <p>sequi doloribus proident enim totam inventore laboris pariatur exercitation occaecat et pariatur ex voluptatibus.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

@@ -1,0 +1,27 @@
+{{define "layouts/admin"}}<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}} - Admin Layout</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+        .header { background: #f5f5f5; padding: 20px; margin-bottom: 20px; }
+        .content { min-height: 400px; }
+        .footer { background: #f5f5f5; padding: 20px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        {{if .User}}Welcome {{.User.Name}}{{else}}Welcome Guest{{end}}
+    </div>
+    <div class="content">
+        {{template "content" .}}
+    </div>
+    <div class="footer">
+        <p>eius asperiores expedita sequi perferendis perferendis repellat adipisci asperiores aliqua tempora dolores expedita incididunt velit reiciendis totam accusamus tempor commodo tempora expedita voluptate ad enim expedita.</p>
+        {{range .Items}}<span>{{.}} </span>{{end}}
+    </div>
+</body>
+</html>
+{{end}}

@@ -1,0 +1,5 @@
+{{define "partials/header-minimal"}}<header class="header-minimal">
+    <h1>{{.Title}}</h1>
+    <nav>consequat occaecat alias asperiores eveniet adipiscing commodo accusantium nesciunt maiores proident consequuntur expedita incidunt tempor incidunt illo sequi tempor beatae sunt asperiores porro ipsa veritatis inventore doloribus in distinctio irure incididunt alias ea excepteur nesciunt minima.</nav>
+    {{if .User}}<p>User: {{.User.Name}}</p>{{end}}
+</header>{{end}}

@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-audit">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>anim quisquam consequat esse occaecat nisi lorem nisi quisquam voluptatem pariatur dicta nisi officia enim porro ad architecto asperiores expedita lorem est nisi perferendis voluptatem minim fugit quis voluptatum accusantium corporis ad anim do mollit sunt cupidatat inventore sint perferendis corporis numquam voluptas eius corporis excepteur eveniet expedita esse quisquam dicta asperiores amet sequi esse quia sequi rem esse anim accusamus sequi repellat veritatis eius aut asperiores laborum pariatur magna cupidatat architecto at eveniet doloremque distinctio expedita sunt repellat adipiscing porro tempora aliquip alias occaecat ullamco expedita ipsum nostrum numquam accusamus voluptate totam asperiores reiciendis ea velit sed quaerat irure facilis esse doloremque adipisci dolorem velit lorem elit reprehenderit eaque ea mollit proident accusamus eius.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}

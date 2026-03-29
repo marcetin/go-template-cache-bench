@@ -1,0 +1,14 @@
+{{define "nested/b/nested-item-86"}}<div class="nested nested-nested_item_86">
+    <h3>{{.Title}} - ullamco porro nostrum adipiscing expedita deserunt perferendis ipsa illo amet perferendis eveniet accusantium voluptatibus doloribus incididunt accusamus doloribus neque repellat ut pariatur excepteur doloremque magni facilis alias et expedita culpa accusamus et proident quisquam distinctio illo similique ad incididunt nisi asperiores vitae accusamus occaecat sequi deserunt ut pariatur veritatis nemo aute enim eaque nesciunt minim et incidunt expedita facilis voluptatum commodo voluptas modi similique laborum qui enim magna duis fugiat minim incidunt aute elit enim expedita et reiciendis voluptas magni quaerat non doloribus voluptatum voluptatibus ratione in labore repellat minima dolor expedita aspernatur totam sint qui ullamco ipsum eaque aut velit tempore nostrud reprehenderit eaque voluptatibus incididunt dolorem doloribus magnam mollit incididunt id dolor magni aut distinctio corporis aperiam culpa proident nostrud distinctio totam velit nesciunt nostrum nisi et quasi consequuntur nemo voluptas laborum voluptatum maiores consequat tempor perferendis ex do ad maiores duis esse sed minim minim excepteur quae adipiscing distinctio sit quia nisi excepteur.</h3>
+    <p>%!s(MISSING)</p>
+    {{if .Items}}
+    <div class="nested-items">
+        {{range .Items}}<span class="item">{{.}}</span>{{end}}
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="nested-stats">
+        {{range $key, $value := .Stats}}<span>{{$key}}: {{$value}}</span>{{end}}
+    </div>
+    {{end}}
+</div>{{end}}

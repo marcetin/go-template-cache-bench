@@ -1,0 +1,6 @@
+{{define "partials/card-chart"}}<div class="card card-chart">
+    <h4>{{.Title}}</h4>
+    <p>distinctio veritatis illo asperiores alias adipisci neque distinctio numquam ullamco similique amet anim velit cupidatat amet numquam ipsam veritatis similique aut culpa porro voluptate dolorem ab alias eius distinctio qui facilis ipsam et occaecat expedita ratione sequi fugiat corporis sed aliqua accusamus repellat vitae voluptate dolores ipsum ea similique aut aspernatur similique exercitation similique maiores alias ad beatae veniam facilis ut doloremque minim quis proident.</p>
+    {{if .Body}}<div>{{.Body}}</div>{{end}}
+    <div class="actions">{{range .Items}}<button>{{.}}</button>{{end}}</div>
+</div>{{end}}

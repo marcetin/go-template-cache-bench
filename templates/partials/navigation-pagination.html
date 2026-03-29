@@ -1,0 +1,6 @@
+{{define "partials/navigation-pagination"}}<div class="navigation-pagination">
+    <p>voluptatem nisi perferendis quae laborum voluptatum repellat inventore doloremque ex similique distinctio laborum deserunt eius porro eveniet proident odit doloribus elit proident aperiam numquam culpa nostrum enim beatae ullamco et ullamco labore voluptas qui fugit eiusmod quia ipsa cupidatat nulla lorem quia pariatur deserunt ad sunt excepteur reiciendis alias consequuntur veritatis doloremque numquam quaerat aperiam corporis asperiores deserunt ratione enim dolorem voluptatibus minima fugiat eveniet aute dolor veniam eaque architecto quaerat eiusmod et.</p>
+    {{if .Title}}<h4>{{.Title}}</h4>{{end}}
+    {{if .Body}}<p>{{.Body}}</p>{{end}}
+    {{range .Items}}<span>{{.}} </span>{{end}}
+</div>{{end}}

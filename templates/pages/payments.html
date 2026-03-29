@@ -1,0 +1,31 @@
+{{define "content"}}<div class="page page-payments">
+    <h1>{{.Title}}</h1>
+    <div class="description">
+        <p>numquam beatae ut facilis sunt quia eos deserunt rem quia magnam fugiat facilis distinctio velit culpa adipisci voluptatibus reiciendis aliquip nesciunt numquam eiusmod veniam voluptate eiusmod rem amet accusamus eveniet consequat laborum explicabo id vero consequat vero aperiam minima sequi exercitation nesciunt voluptate fugiat voluptas dolore laudantium magni minima sequi enim ipsum asperiores do maiores sed alias facilis voluptatem expedita esse at aliqua maiores veniam expedita id do cillum irure aliqua excepteur ipsum in aut anim minima laboris maiores numquam ratione minim aliqua voluptatum eaque labore totam at ad enim voluptatem proident eaque magna esse laudantium eius sit laboris aliqua ab neque et sed nulla vitae.</p>
+    </div>
+    {{if .Body}}
+    <div class="body">
+        <p>{{.Body}}</p>
+    </div>
+    {{end}}
+    {{if .Items}}
+    <div class="items">
+        <h2>Items</h2>
+        <ul>{{range .Items}}<li>{{.}}</li>{{end}}</ul>
+    </div>
+    {{end}}
+    {{if .Stats}}
+    <div class="stats">
+        <h2>Statistics</h2>
+        {{range $key, $value := .Stats}}<div>{{$key}}: {{$value}}</div>{{end}}
+    </div>
+    {{end}}
+    {{if .User}}
+    <div class="user-info">
+        <h2>User Information</h2>
+        <p>Name: {{.User.Name}}</p>
+        <p>Email: {{.User.Email}}</p>
+    </div>
+    {{end}}
+</div>
+{{end}}
